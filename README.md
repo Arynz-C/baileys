@@ -96,3 +96,4 @@ Cocok untuk membuat bot, otomatisasi layanan pelanggan, atau aplikasi komunikasi
 📚 For full documentation, installation instructions, and usage examples, please refer to the official GitHub repository and join the community discussions. This project is actively maintained and continuously improved to support developers building modern WhatsApp automation solutions.
 
 🙏 Thank you for choosing WhatsApp Baileys as your trusted tool for WhatsApp automation. We appreciate your support!
+# baileys-corp

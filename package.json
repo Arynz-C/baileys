@@ -1,21 +1,21 @@
 {
     "name": "lilys-baileys",
     "version": "1.2.9",
-    "description": "Whatsapp baileys coded by Fallzx-Coderid.",
+    "description": "Whatsapp baileys modified By Rynz.",
     "keywords": [
         "whatsapp",
         "lily-baileys",
         "baileys",
         "whatsapp-web",
         "whatsapp-chat",
-        "fallzx",
+        "rynz",
         "wabot",
         "botwa",
         "stvnnvs"
     ],
-    "homepage": "https://github.com/FallEzz/baileys-corp.git",
+    "homepage": "https://github.com/Arynz-C/baileys-corp.git",
     "repository": {
-        "url": "https://github.com/FallEzz/baileys-corp.git"
+        "url": "https://github.com/Arynz-C/baileys-corp.git"
     },
     "license": "MIT",
     "author": "Adhiraj Singh",
