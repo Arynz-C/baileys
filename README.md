@@ -97,3 +97,4 @@ Cocok untuk membuat bot, otomatisasi layanan pelanggan, atau aplikasi komunikasi
 
 🙏 Thank you for choosing WhatsApp Baileys as your trusted tool for WhatsApp automation. We appreciate your support!
 # baileys-corp
+# baileys-corp
